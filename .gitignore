@@ -1,0 +1,26 @@
+# Сборки и бинарные файлы
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+
+# Исполняемые файлы
+*.exe
+*.lib
+*.dll
+*.pdb
+
+# Настройки Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Python (если есть скрипты)
+__pycache__/
+*.pyc
+*.pyo
+
+# Системные файлы
+Thumbs.db
+.DS_Store

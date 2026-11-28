@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake *)",
+      "Bash(rm *)",
+      "Bash(rmdir *)",
+      "Bash(build\\release\\radio_crypto_app.exe)",
+      "Bash(timeout *)",
+      "Bash(powershell *)",
+      "Bash(type *)",
+      "Bash(start *)",
+      "Bash(sed *)",
+      "Bash(select-string *)",
+      "Bash(select-object *)",
+      "Bash(findstr *)",
+      "Bash(dir *)",
+      "Bash(del *)",
+      "Bash(taskkill *)",
+      "Bash(build\\debug\\run_tests.exe)",
+      "Bash(set *)",
+      "Bash(g++ *)",
+      "Bash(tests/test_kness.exe)",
+      "Bash(cmd *)",
+      "Bash(build\\debug\\run_tests_kness.exe)",
+      "Bash(build\\debug\\run_tests_kness_standalone.exe)",
+      "Bash(build\\debug\\radio_crypto_app.exe)",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(c:\\users\\icygh\\appdata\\local\\python\\pythoncore-3.15-64\\python.exe *)"
+    ]
+  },
+  "$version": 3
+}
